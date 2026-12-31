@@ -1,0 +1,11 @@
+{
+  "name": "stagetrac",
+  "version": "1.0.0",
+  "description": "Ask about your workshop's jobs in Stagetrac: what is overdue, what needs attention, which tasks are left and how booked hours compare with the estimate. Read-only.",
+  "author": { "name": "Stagetrac", "email": "admin@stagetrac.com" },
+  "homepage": "https://stagetrac.com",
+  "license": "MIT",
+  "keywords": ["stagetrac", "job management", "workshop", "manufacturing", "production"],
+  "logo": "assets/logo.png",
+  "mcpServers": "mcp.json"
+}
